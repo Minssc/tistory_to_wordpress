@@ -6,8 +6,9 @@ DELETE_ALL = True # DELETE ALL posts and media files before uploading.
 DELETE_FORCE = True # ***FORCE*** delete when deleting, no need to empty bin. 
 FIX_LINKS = True # Redirect tistory links to WP. 
 
-SERVER_IP = '10.0.1.167'
+SERVER_IP = '10.0.0.1'
 WP_URL = f'http://{SERVER_IP}/wordpress' # URL to WP, may need to omit /wordpress. 
+TISTORY_NAME = 'test'
 
 with open('api_key.txt', 'r') as f:
     for line in f.readlines():

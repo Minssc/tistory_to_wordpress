@@ -165,8 +165,8 @@ def main():
         
         to_update:list[Post_JSON] = []
         for post in posts:
-            post.content, cnt = re.subn(r'https://jr-drew\.tistory\.com/(\d+)', replacer, post.content)
-            post.content, cnt2 = re.subn(r'jr-drew\.tistory\.com', WP_URL[WP_URL.find('//') + 2:], post.content) ### this needs to be double checked
+            post.content, cnt = re.subn(fr'https://{TISTORY_NAME}\.tistory\.com/(\d+)', replacer, post.content)
+            post.content, cnt2 = re.subn(fr'{TISTORY_NAME}\.tistory\.com', WP_URL[WP_URL.find('//') + 2:], post.content) ### this needs to be double checked
             if cnt or cnt2:
                 to_update.append((post, cnt + cnt2))
 
